@@ -55,6 +55,7 @@
 - **Telegram:** [@Boris80lb](https://t.me/Boris80lb)
 - **Email:** lelkovb@gmail.com
 - **GitHub:** [github.com/lelkovb-hub](https://github.com/lelkovb-hub)
+- [Telephone] +998 94 511-32-07
 
 ---
 
